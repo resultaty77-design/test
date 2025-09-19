@@ -1,0 +1,67 @@
+{
+  "name": "okecbot-adsense",
+  "version": "1.0.0",
+  "description": "This package run bots builded on the okecbot.com website",
+  "main": "main.js",
+  "scripts": {
+    "test": "electron .",
+    "build": "electron-builder",
+    "build:win": "electron-builder --win --x64"
+  },
+  "keywords": [
+    "bot",
+    "adsense"
+  ],
+  "author": "dannyokec",
+  "license": "ISC",
+  "dependencies": {
+    "@stableproxy/puppeteer-page-proxy": "^2.3.2",
+    "axios": "^1.6.8",
+    "concurrently": "^8.2.2",
+    "console-log-colors": "^0.5.0",
+    "cors": "^2.8.5",
+    "electron": "^35.1.5",
+    "express": "^4.21.2",
+    "ghost-cursor": "^1.1.19",
+    "luxon": "^3.4.3",
+    "nodemon": "^3.0.1",
+    "openai": "^4.49.1",
+    "puppeteer": "^24.6.1",
+    "puppeteer-extra": "^3.1.11",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "puppeteer-page-proxy": "^1.2.8",
+    "sharp": "^0.33.4",
+    "ws": "^8.14.2"
+  },
+  "build": {
+    "appId": "com.dannyokec.okecbot",
+    "productName": "OkecBot",
+    "directories": {
+      "output": "compiled"
+    },
+    "files": [
+      "bot/**/*",
+      "bot/WIRE_FRAME/humans",
+      "node_modules/**/*",
+      "nodejsv22/**/*",
+      "okecbot_states",
+      "okecbotEngine/**/*",
+      "website/**/*",
+      "about.json",
+      "ai-agent.js",
+      "checkUpdate.js",
+      "dev.js",
+      "main.js",
+      "package.json",
+      "package-lock.json",
+      "server.js"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "icons/okecbot-icon-254.ico"
+    }
+  },
+  "devDependencies": {
+    "electron-builder": "^26.0.12"
+  }
+}
